@@ -1,0 +1,32 @@
+/* Paleta azul corporativa sobre Bootstrap 5 */
+:root {
+  --sga-navy: #0a2a5e;
+  --sga-blue: #1558b0;
+  --sga-sky: #e8f0fb;
+  --bs-primary: #1558b0;
+  --bs-primary-rgb: 21, 88, 176;
+  --bs-link-color: #1558b0;
+  --bs-body-bg: #f3f6fb;
+  --bs-body-color: #1c2b44;
+}
+.btn-primary { --bs-btn-bg:#1558b0; --bs-btn-border-color:#1558b0; --bs-btn-hover-bg:#0a2a5e; --bs-btn-hover-border-color:#0a2a5e; --bs-btn-active-bg:#0a2a5e; }
+.btn-outline-primary { --bs-btn-color:#1558b0; --bs-btn-border-color:#1558b0; --bs-btn-hover-bg:#1558b0; }
+.text-primary { color: var(--sga-blue) !important; }
+.bg-navy { background: var(--sga-navy) !important; }
+.auth-wrap { min-height: 100vh; background: linear-gradient(135deg, #0a2a5e 0%, #1558b0 100%); }
+.auth-card { max-width: 440px; border: 0; border-radius: .75rem; }
+.sidebar { width: 260px; min-height: 100vh; background: var(--sga-navy); transition: margin .2s; flex-shrink: 0; }
+.sidebar .nav-link { color: #b9cdee; border-radius: .5rem; padding: .55rem .9rem; }
+.sidebar .nav-link:hover { background: rgba(255,255,255,.08); color: #fff; }
+.sidebar .nav-link.active { background: var(--sga-blue); color: #fff; }
+.content { min-width: 0; }
+@media (max-width: 991.98px) {
+  .sidebar { position: fixed; z-index: 1040; margin-left: -260px; }
+  .sidebar.open { margin-left: 0; }
+  .backdrop-mobile { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 1030; }
+}
+.stat-card { border: 0; border-left: 4px solid var(--sga-blue); }
+.table thead th { background: var(--sga-sky); color: var(--sga-navy); white-space: nowrap; }
+.modal-backdrop-custom { position: fixed; inset: 0; background: rgba(10,42,94,.55); z-index: 1050; overflow-y: auto; }
+.captcha-box { border-radius: .4rem; border: 1px solid #ced4da; background: #fff; }
+.strength-bar { height: 6px; border-radius: 3px; }
